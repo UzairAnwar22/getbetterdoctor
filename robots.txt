@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /wp-admin/
+Disallow: /private/
+Disallow: /search/
+Disallow: /demo/
+Disallow: /patient/auth/login
+Disallow: /admin/orders
+Disallow: /forget-password
+Disallow: /skin-care-template-9
+Disallow: /treatments/final-testing
+
+Sitemap: https://getbetterdoctor.com/sitemap.xml
